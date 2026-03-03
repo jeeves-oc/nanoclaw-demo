@@ -1,0 +1,86 @@
+---
+import '../styles/global.css';
+import Navigation from '../components/Navigation';
+import Hero from '../components/Hero';
+import SecurityArchitecture from '../components/SecurityArchitecture';
+import SimplicitySection from '../components/SimplicitySection';
+import Capabilities from '../components/Capabilities';
+import SetupSection from '../components/SetupSection';
+import TrustSection from '../components/TrustSection';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="generator" content={Astro.generator} />
+
+		<!-- SEO Meta Tags -->
+		<title>NanoClaw: Container-Isolated AI Agents You Can Audit</title>
+		<meta name="description" content="Personal AI agent with OS-level container isolation. 3,900 lines of auditable code. 8-minute setup. Your machine, your control. Built for engineers who read source." />
+		<meta name="keywords" content="AI agent, container isolation, auditable AI, personal automation, secure AI, lightweight AI framework, Claude agent, open source AI" />
+
+		<!-- Open Graph Meta Tags -->
+		<meta property="og:title" content="NanoClaw: Container-Isolated AI Agents You Can Audit" />
+		<meta property="og:description" content="Personal AI agent with OS-level container isolation. 3,900 lines of auditable code. Your machine, your control." />
+		<meta property="og:type" content="website" />
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+	</head>
+	<body>
+		<Navigation client:load />
+		<main>
+			<Hero client:load />
+			<div id="security">
+				<SecurityArchitecture client:load />
+			</div>
+			<div id="simplicity">
+				<SimplicitySection client:load />
+			</div>
+			<div id="capabilities">
+				<Capabilities client:load />
+			</div>
+			<div id="setup">
+				<SetupSection client:load />
+			</div>
+			<TrustSection client:load />
+		</main>
+		<footer class="bg-[var(--color-bg-secondary)] border-t border-[var(--color-border-subtle)] py-12">
+			<div class="container mx-auto px-6">
+				<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+					<div class="flex items-center gap-2">
+						<div class="w-8 h-8 bg-gradient-to-br from-[var(--color-accent-primary)] to-[var(--color-accent-security)] rounded-lg flex items-center justify-center">
+							<svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+							</svg>
+						</div>
+						<span class="text-lg font-bold text-[var(--color-text-primary)]">NanoClaw</span>
+					</div>
+					<div class="flex gap-8 text-sm">
+						<a href="https://github.com/qwibitai/nanoclaw" target="_blank" rel="noopener noreferrer" class="text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+							GitHub
+						</a>
+						<a href="https://nanoclaw.dev" target="_blank" rel="noopener noreferrer" class="text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+							Documentation
+						</a>
+						<a href="https://nanoclaw.dev/blog/nanoclaw-security-model" target="_blank" rel="noopener noreferrer" class="text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+							Security Model
+						</a>
+						<a href="https://discord.gg/nanoclaw" target="_blank" rel="noopener noreferrer" class="text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+							Discord
+						</a>
+					</div>
+					<div class="text-sm text-[var(--color-text-tertiary)]">
+						MIT Licensed
+					</div>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
