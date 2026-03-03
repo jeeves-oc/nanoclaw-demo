@@ -2,6 +2,9 @@
 
 A premium demo site for NanoClaw - container-isolated AI agents built for auditability.
 
+**Live Site:** https://jeeves-oc.github.io/nanoclaw-demo/
+**Repository:** https://github.com/jeeves-oc/nanoclaw-demo
+
 ## Overview
 
 This demo site is designed specifically for senior Microsoft engineers, emphasizing:
@@ -18,13 +21,25 @@ This demo site is designed specifically for senior Microsoft engineers, emphasiz
 - **Tailwind CSS 4** - Utility-first styling
 - **TypeScript** - Type safety
 
-## Quick Start
+## Local Development
 
 ```bash
-npm install       # Install dependencies
-npm run dev       # Start dev server at localhost:4321/nanoclaw
-npm run build     # Build for production
-npm run preview   # Preview production build
+# Clone the repository
+git clone https://github.com/jeeves-oc/nanoclaw-demo.git
+cd nanoclaw-demo
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+# Site runs at http://localhost:4321/nanoclaw-demo/
+
+# Build for production
+npm run build
+
+# Preview production build locally
+npm run preview
 ```
 
 ## Design System
@@ -75,14 +90,21 @@ The site follows a strict content strategy targeting skeptical senior engineers:
 
 ## Deployment
 
-The site is configured for GitHub Pages deployment:
-- Base path: `/nanoclaw`
-- Site: `https://anthropics.github.io`
-- Static output with asset optimization
+The site automatically deploys to GitHub Pages via GitHub Actions on every push to `main`:
+- **Production URL:** https://jeeves-oc.github.io/nanoclaw-demo/
+- **Base path:** `/nanoclaw-demo`
+- **Build type:** GitHub Actions workflow
+- **Static output:** Astro builds to `/dist` with full asset optimization
 
-Build command:
+The deployment workflow:
+1. Pushes to `main` trigger the GitHub Actions workflow
+2. Dependencies are installed and site is built
+3. Built assets are deployed to GitHub Pages
+4. Site is live within 2-3 minutes
+
+To deploy manually, push to the `main` branch:
 ```bash
-npm run deploy
+git push origin main
 ```
 
 ## License
