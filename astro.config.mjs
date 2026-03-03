@@ -6,8 +6,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://anthropics.github.io',
-  base: '/nanoclaw',
+  site: 'https://jeeves-oc.github.io',
+  base: '/nanoclaw-demo',
   integrations: [react()],
   output: 'static',
   build: {
